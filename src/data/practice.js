@@ -18,6 +18,7 @@ export const PRACTICE = {
   hcpcVerifyUrl: 'https://www.hcpc-uk.org/check-the-register/',
   cspNumber: '073151',
   cspUrl: 'https://www.csp.org.uk/',
+  insuranceSummary: '£7.5m Medical Professional Liability (£10m aggregate) · £10m Public Liability (CSP / James Hallam, 1 Jul 2026 – 30 Jun 2027)',
   sbprUrl: 'https://www.sbpr.info/',
 
   // Contact Details
