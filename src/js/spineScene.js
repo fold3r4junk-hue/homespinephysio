@@ -73,23 +73,15 @@ export function initSpineScene(canvas) {
     opacity: 0.92,
   });
 
+  // Dedicated lumbar tension disc material (glows warm crimson when compressed, eases to terracotta on decompression)
   const lumbarDiscMat = new THREE.MeshPhysicalMaterial({
     color: 0xb8412f,
     roughness: 0.42,
     metalness: 0.08,
-    emissive: 0xff8a1f,
+    emissive: 0xc8102e,
     emissiveIntensity: 0.35,
     transparent: true,
     opacity: 0.96,
-  });
-
-  // Sculptural alabaster hand material (Meraia-inspired tactile ceramic/marble finish)
-  const handMat = new THREE.MeshPhysicalMaterial({
-    color: 0xf1e8db,
-    roughness: 0.32,
-    metalness: 0.04,
-    clearcoat: 0.28,
-    clearcoatRoughness: 0.38,
   });
 
   const nerveMat = new THREE.MeshBasicMaterial({
@@ -213,93 +205,6 @@ export function initSpineScene(canvas) {
     pulseOrbs.push({ mesh: orb, offset: i / 3, speed: 0.24 + i * 0.04 });
   }
 
-  // Option C: "From Hospital to Home" — Minimalist Architectural Home Portal Framing the 3D Spine
-  const portalGroup = new THREE.Group();
-  spineGroup.add(portalGroup);
-
-  const portalGoldMat = new THREE.MeshPhysicalMaterial({
-    color: 0xd99b66,
-    emissive: 0xff8a1f,
-    emissiveIntensity: 0.28,
-    roughness: 0.25,
-    metalness: 0.72,
-    transparent: true,
-    opacity: 0.92,
-  });
-
-  const portalInnerMat = new THREE.MeshBasicMaterial({
-    color: 0xffb469,
-    transparent: true,
-    opacity: 0.48,
-  });
-
-  // Outer architectural home silhouette (pitched roof + vertical sanctuary frame)
-  const wOuter = 2.05;
-  const hBase = -3.15;
-  const hEave = 1.85;
-  const hPeak = 3.25;
-  const outerPts = [
-    new THREE.Vector3(-wOuter, hBase, -0.35),
-    new THREE.Vector3(-wOuter, hEave, -0.35),
-    new THREE.Vector3(0, hPeak, -0.35),
-    new THREE.Vector3(wOuter, hEave, -0.35),
-    new THREE.Vector3(wOuter, hBase, -0.35),
-    new THREE.Vector3(-wOuter, hBase, -0.35),
-  ];
-
-  // Build crisp straight architectural struts along the outer home frame
-  for (let i = 0; i < outerPts.length - 1; i++) {
-    const a = outerPts[i];
-    const b = outerPts[i + 1];
-    const len = a.distanceTo(b);
-    const mid = a.clone().add(b).multiplyScalar(0.5);
-    const strut = new THREE.Mesh(new THREE.CylinderGeometry(0.022, 0.022, len, 10), portalGoldMat);
-    strut.position.copy(mid);
-    strut.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), b.clone().sub(a).normalize());
-    portalGroup.add(strut);
-  }
-
-  // Inner delicate golden hairline echo frame
-  const wInner = 1.72;
-  const innerPts = [
-    new THREE.Vector3(-wInner, hBase + 0.25, -0.5),
-    new THREE.Vector3(-wInner, hEave - 0.12, -0.5),
-    new THREE.Vector3(0, hPeak - 0.34, -0.5),
-    new THREE.Vector3(wInner, hEave - 0.12, -0.5),
-    new THREE.Vector3(wInner, hBase + 0.25, -0.5),
-  ];
-  for (let i = 0; i < innerPts.length - 1; i++) {
-    const a = innerPts[i];
-    const b = innerPts[i + 1];
-    const len = a.distanceTo(b);
-    const mid = a.clone().add(b).multiplyScalar(0.5);
-    const strut = new THREE.Mesh(new THREE.CylinderGeometry(0.01, 0.01, len, 8), portalInnerMat);
-    strut.position.copy(mid);
-    strut.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), b.clone().sub(a).normalize());
-    portalGroup.add(strut);
-  }
-
-  // Luminous golden sanctuary threshold disc at the base of the home portal
-  const baseGlowMat = new THREE.MeshBasicMaterial({
-    color: 0xffb469,
-    transparent: true,
-    opacity: 0.22,
-    side: THREE.DoubleSide,
-  });
-  const baseRing = new THREE.Mesh(new THREE.RingGeometry(1.15, 1.45, 64), baseGlowMat);
-  baseRing.rotation.x = Math.PI / 2;
-  baseRing.position.set(0, hBase + 0.04, 0);
-  portalGroup.add(baseRing);
-
-  // Corner luminous accent nodes at eaves & roof peak
-  const nodeGeo = new THREE.SphereGeometry(0.055, 14, 14);
-  const nodeMat = new THREE.MeshBasicMaterial({ color: 0xfff3e0 });
-  [outerPts[1], outerPts[2], outerPts[3]].forEach((pt) => {
-    const n = new THREE.Mesh(nodeGeo, nodeMat);
-    n.position.copy(pt);
-    portalGroup.add(n);
-  });
-
   // Fluid orbital alignment halos around lumbar & thoracic zones
   const haloRings = [];
   const haloConfigs = [
@@ -374,17 +279,17 @@ export function initSpineScene(canvas) {
   window.addEventListener('resize', resize, { passive: true });
   window.addEventListener('orientationchange', () => setTimeout(resize, 120), { passive: true });
 
-  // Pointer & touch spring physics + Option C "Home Portal" opening choreography
+  // Pointer & touch spring physics + Option A "The Decompression" sequence
   const pointer = { x: 0, y: 0, tx: 0, ty: 0 };
   let rippleStrength = 0;
   let ripplePhase = 0;
-  let portalProgress = 0; // 0 = portal emerging, 1 = sanctuary open & luminous
-  let portalRunning = true;
+  let decompProgress = 0; // 0 = compressed lumbar tension, 1 = aligned & decompressed
+  let decompRunning = true;
 
-  function triggerPortalOpening() {
-    portalProgress = 0;
-    portalRunning = true;
-    rippleStrength = 1.2;
+  function triggerDecompression() {
+    decompProgress = 0;
+    decompRunning = true;
+    rippleStrength = 1.25;
     ripplePhase = 0;
   }
 
@@ -468,26 +373,20 @@ export function initSpineScene(canvas) {
         rippleStrength = 0;
       }
 
-      if (portalRunning) {
-        portalProgress = Math.min(1, portalProgress + dt / 1.85);
-        if (portalProgress >= 1) portalRunning = false;
+      if (decompRunning) {
+        decompProgress = Math.min(1, decompProgress + dt / 1.85);
+        if (decompProgress >= 1) decompRunning = false;
       }
-      const portalEase = 1 - Math.pow(1 - portalProgress, 4);
+      // Smooth cubic-out decompression curve (0 = compressed crimson tension -> 1 = lengthened ease)
+      const decompEase = 1 - Math.pow(1 - decompProgress, 3);
+      const tension = 1 - decompEase;
+
+      lumbarDiscMat.emissiveIntensity = 0.16 + tension * 1.45 + rippleStrength * 0.35;
+
       const scrollFactor = Math.min(window.scrollY / Math.max(window.innerHeight, 1), 1.6);
 
-      // Animate the architectural Home Portal opening gracefully around the spine
-      const portalScale = 0.72 + portalEase * 0.28 + scrollFactor * 0.14;
-      portalGroup.scale.setScalar(portalScale);
-      portalGroup.rotation.y = Math.sin(elapsed * 0.35) * 0.08 - pointer.x * 0.08;
-      portalGoldMat.opacity = portalEase * 0.92;
-      portalGoldMat.emissiveIntensity = 0.22 + (1 - portalEase) * 0.65 + rippleStrength * 0.45;
-      portalInnerMat.opacity = portalEase * (0.38 + Math.sin(elapsed * 1.8) * 0.12);
-      baseRing.scale.setScalar(0.85 + portalEase * 0.2 + Math.sin(elapsed * 1.6) * 0.04);
-      baseGlowMat.opacity = portalEase * (0.2 + rippleStrength * 0.22);
-
-      lumbarDiscMat.emissiveIntensity = 0.24 + portalEase * 0.26 + rippleStrength * 0.55;
-
-      // 1. Per-vertebra fluid biomechanical articulation
+      // 1. Per-vertebra fluid biomechanical articulation + visible decompression lengthening
+      const heightScale = 0.78 + 0.22 * decompEase;
       for (let i = 0; i < vertebrae.length; i++) {
         const v = vertebrae[i];
         const wave = Math.sin(elapsed * 1.45 - v.t * 4.2);
@@ -497,20 +396,21 @@ export function initSpineScene(canvas) {
             ? Math.exp(-Math.pow((v.t - ripplePhase * 0.35) * 4.5, 2)) * rippleStrength
             : 0;
 
-        const dynX = v.baseX + sway * 0.13 + pointer.x * 0.22 * (v.t - 0.5) + ripple * 0.16;
+        const tensionBendX = Math.sin(v.t * Math.PI) * 0.52 * tension;
+        const dynX = v.baseX + tensionBendX + sway * 0.13 + pointer.x * 0.22 * (v.t - 0.5) + ripple * 0.16;
         const dynZ = v.baseZ + wave * 0.11 - pointer.y * 0.16 * (v.t - 0.5) + ripple * 0.14;
-        const dynY = v.baseY + Math.sin(elapsed * 1.1 + v.t * 2.2) * 0.035 + scrollFactor * (v.t - 0.5) * 0.45;
+        const dynY = v.baseY * heightScale + Math.sin(elapsed * 1.1 + v.t * 2.2) * 0.035 + scrollFactor * (v.t - 0.5) * 0.45;
 
         v.mesh.position.set(dynX, dynY, dynZ);
         v.mesh.rotation.x = v.baseRotX + wave * 0.08 + pointer.y * 0.1;
-        v.mesh.rotation.z = -sway * 0.07 - pointer.x * 0.12;
+        v.mesh.rotation.z = -sway * 0.07 - pointer.x * 0.12 - tension * 0.22 * Math.cos(v.t * Math.PI);
         v.mesh.rotation.y = Math.sin(elapsed * 0.75 + v.t * 2.4) * 0.15 + ripple * 0.42;
 
         cordPoints[i].set(dynX, dynY, dynZ - 0.32 * v.scale);
 
         if (i < discs.length) {
           const d = discs[i];
-          d.mesh.position.set(dynX, dynY + 0.21, dynZ);
+          d.mesh.position.set(dynX, dynY + 0.21 * heightScale, dynZ);
           d.mesh.rotation.x = v.mesh.rotation.x;
           d.mesh.rotation.z = v.mesh.rotation.z;
           d.mesh.rotation.y = v.mesh.rotation.y;
@@ -586,9 +486,9 @@ export function initSpineScene(canvas) {
       userPaused = nextPaused;
       syncLoop();
     },
-    playPortalOpening() {
+    playDecompression() {
       if (!userPaused) {
-        triggerPortalOpening();
+        triggerDecompression();
         syncLoop();
       }
     },

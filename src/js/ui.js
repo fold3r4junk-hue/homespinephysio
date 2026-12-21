@@ -104,8 +104,8 @@ export function initApp() {
   // 1. Hydrate bound attributes safely via DOM APIs (static HTML already pre-rendered for SEO/GEO)
   hydratePracticeData();
 
-  // 2. Option C: "From Hospital to Home" Opening Sequence (deliberate 1.5s 000% -> 100% counter)
-  let spineCtrl = { setPaused() {}, playPortalOpening() {} };
+  // 2. Option A: "The Decompression" Opening Sequence (deliberate 1.4s 000% -> 100% counter)
+  let spineCtrl = { setPaused() {}, playDecompression() {} };
   const preloader = document.querySelector('.preloader');
   let preloaderFinished = false;
 
@@ -130,7 +130,7 @@ export function initApp() {
           setTimeout(() => {
             preloader.classList.add('is-done');
             preloaderFinished = true;
-            spineCtrl.playPortalOpening();
+            spineCtrl.playDecompression();
           }, 180);
         }
       }
@@ -179,7 +179,7 @@ export function initApp() {
         spineCtrl = initSpineScene(spineCanvas);
         spineCtrl.setPaused(reducedMotion);
         if (preloaderFinished && !reducedMotion) {
-          spineCtrl.playPortalOpening();
+          spineCtrl.playDecompression();
         }
       })
       .catch(() => {});
