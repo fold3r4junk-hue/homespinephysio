@@ -194,12 +194,43 @@
   <body>
     <a class="skip-link" href="#main">Skip to main content</a>
 
-    <!-- Option A: "The Decompression" Opening Sequence (000% -> 100% + Spine Decompression) -->
+    <!-- Choreographed H6-A Heritage Crest Splash Loader (Spine Aligns -> Crest Converges) -->
     <div class="preloader" aria-hidden="true">
-      <div class="preloader__axis">
-        <div class="preloader__axis-fill"></div>
+      <div class="preloader__stage">
+        <svg class="preloader__crest" viewBox="-26 -20 176 202" width="128" height="148" fill="none">
+          <!-- Subtle shield interior glow/fill (fades in once sides lock) -->
+          <path class="crest-fill"
+                d="M 12 24 C 38 12, 86 12, 112 24 L 112 84 C 112 119, 86 142, 62 154 C 38 142, 12 119, 12 84 Z"
+                fill="#0b1020"/>
+
+          <!-- Phase 1: 7 Spine Levels glide from dispersed positions into anatomical S-curve alignment -->
+          <g class="crest-spine" transform="translate(47, 50) scale(0.58)">
+            <path class="sp-axis" d="M 24 4 C 33 32, 11 82, 24 140" fill="none" stroke="#e08f72" stroke-width="2.4" stroke-linecap="round"/>
+            <g class="sp-lvl sp-lvl--1"><rect x="12" y="4"   width="24" height="10" rx="5"   fill="#f4e7d2" transform="rotate(-7 24 9)"/></g>
+            <g class="sp-lvl sp-lvl--2"><rect x="13" y="23"  width="28" height="11" rx="5.5" fill="#f4e7d2" transform="rotate(-10 27 28)"/></g>
+            <g class="sp-lvl sp-lvl--3"><rect x="10" y="43"  width="32" height="12" rx="6"   fill="#f4e7d2" transform="rotate(-3 26 49)"/></g>
+            <g class="sp-lvl sp-lvl--4"><rect x="5"  y="64"  width="36" height="13" rx="6.5" fill="#f4e7d2" transform="rotate(6 23 70)"/></g>
+            <g class="sp-lvl sp-lvl--5"><rect x="3"  y="86"  width="40" height="14" rx="7"   fill="#c8102e" transform="rotate(8 23 93)"/></g>
+            <g class="sp-lvl sp-lvl--6"><rect x="6"  y="109" width="35" height="12" rx="6"   fill="#f4e7d2" transform="rotate(2 23 115)"/></g>
+            <g class="sp-lvl sp-lvl--7"><rect x="11" y="130" width="26" height="10" rx="5"   fill="#f4e7d2" transform="rotate(-4 24 135)"/></g>
+          </g>
+
+          <!-- Phase 2: Outer Heritage Crest Sides converge from left & right -->
+          <path class="crest-left"
+                d="M 62 154 C 38 142, 12 119, 12 84 L 12 24 C 28 16.5, 45 13.5, 62 13.5"
+                stroke="#f4e7d2" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path class="crest-right"
+                d="M 62 154 C 86 142, 112 119, 112 84 L 112 24 C 96 16.5, 79 13.5, 62 13.5"
+                stroke="#f4e7d2" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+          <!-- Phase 2b: Solid Roof-Gable Crown descends from top to complete H6-A -->
+          <g class="crest-roof">
+            <path d="M 12 24 C 38 12, 86 12, 112 24 L 112 52 L 62 26 L 12 52 Z" fill="#f4e7d2"/>
+            <path d="M 13 52 L 62 26 L 111 52" fill="none" stroke="#e08f72" stroke-width="2.6" stroke-linejoin="round"/>
+          </g>
+        </svg>
       </div>
-      <div class="preloader__kicker">RESTORING ALIGNMENT · HOMESPINEPHYSIO</div>
+      <div class="preloader__brand">HOME<span class="marchio__red">SPINE</span>PHYSIO</div>
       <div class="preloader__num">000%</div>
       <div class="preloader__sub">Specialist Spinal Physiotherapy at Home</div>
     </div>
@@ -222,7 +253,21 @@
     <!-- Fixed Editorial Header (.testata) -->
     <header class="testata" role="banner">
       <a href="./index.html" class="marchio" aria-label="HomeSpinePhysio — Home">
-        HOME<span class="marchio__red">SPINE</span>PHYSIO
+        <svg class="marchio__crest" viewBox="8 10 108 148" width="28" height="38" aria-hidden="true">
+          <path class="crest-body" d="M 12 24 C 38 12, 86 12, 112 24 L 112 84 C 112 119, 86 142, 62 154 C 38 142, 12 119, 12 84 Z" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/>
+          <path d="M 12 24 C 38 12, 86 12, 112 24 L 112 52 L 62 26 L 12 52 Z" fill="currentColor"/>
+          <path class="crest-trim" d="M 13 52 L 62 26 L 111 52" fill="none" stroke-width="2.6" stroke-linejoin="round"/>
+          <g transform="translate(47, 50) scale(0.58)">
+            <rect x="12" y="4"   width="24" height="10" rx="5"   fill="currentColor" transform="rotate(-7 24 9)"/>
+            <rect x="13" y="23"  width="28" height="11" rx="5.5" fill="currentColor" transform="rotate(-10 27 28)"/>
+            <rect x="10" y="43"  width="32" height="12" rx="6"   fill="currentColor" transform="rotate(-3 26 49)"/>
+            <rect x="5"  y="64"  width="36" height="13" rx="6.5" fill="currentColor" transform="rotate(6 23 70)"/>
+            <rect x="3"  y="86"  width="40" height="14" rx="7"   fill="#c8102e"      transform="rotate(8 23 93)"/>
+            <rect x="6"  y="109" width="35" height="12" rx="6"   fill="currentColor" transform="rotate(2 23 115)"/>
+            <rect x="11" y="130" width="26" height="10" rx="5"   fill="currentColor" transform="rotate(-4 24 135)"/>
+          </g>
+        </svg>
+        <span class="marchio__text">HOME<span class="marchio__red">SPINE</span>PHYSIO</span>
       </a>
 
       <div class="testata__actions">
@@ -257,8 +302,22 @@
     <!-- Full-Screen Editorial Menu Drawer -->
     <nav id="site-drawer" class="drawer" aria-label="Primary navigation" aria-hidden="true">
       <div class="drawer__top">
-        <a href="./index.html" class="marchio" style="color: var(--notte-ink);">
-          HOME<span class="marchio__red">SPINE</span>PHYSIO
+        <a href="./index.html" class="marchio marchio--night" style="color: var(--notte-ink);">
+          <svg class="marchio__crest" viewBox="8 10 108 148" width="28" height="38" aria-hidden="true">
+            <path class="crest-body" d="M 12 24 C 38 12, 86 12, 112 24 L 112 84 C 112 119, 86 142, 62 154 C 38 142, 12 119, 12 84 Z" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/>
+            <path d="M 12 24 C 38 12, 86 12, 112 24 L 112 52 L 62 26 L 12 52 Z" fill="currentColor"/>
+            <path class="crest-trim" d="M 13 52 L 62 26 L 111 52" fill="none" stroke-width="2.6" stroke-linejoin="round"/>
+            <g transform="translate(47, 50) scale(0.58)">
+              <rect x="12" y="4"   width="24" height="10" rx="5"   fill="currentColor" transform="rotate(-7 24 9)"/>
+              <rect x="13" y="23"  width="28" height="11" rx="5.5" fill="currentColor" transform="rotate(-10 27 28)"/>
+              <rect x="10" y="43"  width="32" height="12" rx="6"   fill="currentColor" transform="rotate(-3 26 49)"/>
+              <rect x="5"  y="64"  width="36" height="13" rx="6.5" fill="currentColor" transform="rotate(6 23 70)"/>
+              <rect x="3"  y="86"  width="40" height="14" rx="7"   fill="#c8102e"      transform="rotate(8 23 93)"/>
+              <rect x="6"  y="109" width="35" height="12" rx="6"   fill="currentColor" transform="rotate(2 23 115)"/>
+              <rect x="11" y="130" width="26" height="10" rx="5"   fill="currentColor" transform="rotate(-4 24 135)"/>
+            </g>
+          </svg>
+          <span class="marchio__text">HOME<span class="marchio__red">SPINE</span>PHYSIO</span>
         </a>
         <button
           type="button"
@@ -282,7 +341,8 @@
           <li><a href="#medico-legal"><span>07</span> Independent Medico-Legal</a></li>
           <li><a href="#research"><span>08</span> Research &amp; Resources</a></li>
           <li><a href="#faq"><span>09</span> Common Questions</a></li>
-          <li><a href="./contact.html"><span>10</span> Contact Us &rarr;</a></li>
+          <li><a href="./payments.html"><span>10</span> Fees &amp; Payments</a></li>
+          <li><a href="./contact.html"><span>11</span> Contact Us &rarr;</a></li>
         </ul>
 
         <div class="drawer__meta">
@@ -942,8 +1002,9 @@
                 </div>
               </div>
 
-              <div style="margin-top: 22px;">
+              <div style="margin-top: 22px; display: flex; flex-wrap: wrap; gap: 18px 28px;">
                 <a href="./contact.html" class="inline-link">Check availability for your postcode &rarr;</a>
+                <a href="./payments.html" class="inline-link">View payment methods &amp; terms &rarr;</a>
               </div>
             </div>
 
@@ -1575,8 +1636,22 @@
 
           <footer class="pie" role="contentinfo">
             <div>
-              <a href="./index.html" class="marchio" style="color: var(--notte-ink);">
-                HOME<span class="marchio__red">SPINE</span>PHYSIO
+              <a href="./index.html" class="marchio marchio--night" style="color: var(--notte-ink);">
+                <svg class="marchio__crest" viewBox="8 10 108 148" width="28" height="38" aria-hidden="true">
+                  <path class="crest-body" d="M 12 24 C 38 12, 86 12, 112 24 L 112 84 C 112 119, 86 142, 62 154 C 38 142, 12 119, 12 84 Z" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/>
+                  <path d="M 12 24 C 38 12, 86 12, 112 24 L 112 52 L 62 26 L 12 52 Z" fill="currentColor"/>
+                  <path class="crest-trim" d="M 13 52 L 62 26 L 111 52" fill="none" stroke-width="2.6" stroke-linejoin="round"/>
+                  <g transform="translate(47, 50) scale(0.58)">
+                    <rect x="12" y="4"   width="24" height="10" rx="5"   fill="currentColor" transform="rotate(-7 24 9)"/>
+                    <rect x="13" y="23"  width="28" height="11" rx="5.5" fill="currentColor" transform="rotate(-10 27 28)"/>
+                    <rect x="10" y="43"  width="32" height="12" rx="6"   fill="currentColor" transform="rotate(-3 26 49)"/>
+                    <rect x="5"  y="64"  width="36" height="13" rx="6.5" fill="currentColor" transform="rotate(6 23 70)"/>
+                    <rect x="3"  y="86"  width="40" height="14" rx="7"   fill="#c8102e"      transform="rotate(8 23 93)"/>
+                    <rect x="6"  y="109" width="35" height="12" rx="6"   fill="currentColor" transform="rotate(2 23 115)"/>
+                    <rect x="11" y="130" width="26" height="10" rx="5"   fill="currentColor" transform="rotate(-4 24 135)"/>
+                  </g>
+                </svg>
+                <span class="marchio__text">HOME<span class="marchio__red">SPINE</span>PHYSIO</span>
               </a>
               <p style="color: var(--notte-ink-2); margin-top: 16px; max-width: 34ch; font-size: 15px;">
                 Mr Poorna P Veerappa, MSc BSc MCSP — Consultant Physiotherapist in Spinal Orthopaedics. Home visits
@@ -1596,6 +1671,7 @@
                 <li><a href="#medico-legal">Medico-Legal Reports</a></li>
                 <li><a href="#research">Research &amp; Links</a></li>
                 <li><a href="#faq">Common Questions</a></li>
+                <li><a href="./payments.html">Payments</a></li>
                 <li><a href="./contact.html">Contact Us</a></li>
                 <li><a href="./privacy.html">Privacy &amp; GDPR</a></li>
                 <li><a href="./preston.html">Preston Physio</a></li>

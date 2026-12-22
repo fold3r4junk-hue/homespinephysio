@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 124 168" width="124" height="168" role="img" aria-label="HomeSpinePhysio Heritage Crest">
+  <path d="M 12 24 C 38 12, 86 12, 112 24 L 112 84 C 112 119, 86 142, 62 154 C 38 142, 12 119, 12 84 Z"
+        fill="#0b1020" stroke="#f4e7d2" stroke-width="3.6" stroke-linejoin="round"/>
+  <path d="M 12 24 C 38 12, 86 12, 112 24 L 112 52 L 62 26 L 12 52 Z" fill="#f4e7d2"/>
+  <path d="M 13 52 L 62 26 L 111 52" fill="none" stroke="#e08f72" stroke-width="2.4" stroke-linejoin="round"/>
+  <g transform="translate(47, 50) scale(0.58)">
+    <path d="M 24 4 C 33 32, 11 82, 24 140" fill="none" stroke="#e08f72" stroke-width="2.2" opacity="0.5"/>
+    <rect x="12" y="4"   width="24" height="10" rx="5"   fill="#f4e7d2" transform="rotate(-7 24 9)"/>
+    <rect x="13" y="23"  width="28" height="11" rx="5.5" fill="#f4e7d2" transform="rotate(-10 27 28)"/>
+    <rect x="10" y="43"  width="32" height="12" rx="6"   fill="#f4e7d2" transform="rotate(-3 26 49)"/>
+    <rect x="5"  y="64"  width="36" height="13" rx="6.5" fill="#f4e7d2" transform="rotate(6 23 70)"/>
+    <rect x="3"  y="86"  width="40" height="14" rx="7"   fill="#c8102e" transform="rotate(8 23 93)"/>
+    <rect x="6"  y="109" width="35" height="12" rx="6"   fill="#f4e7d2" transform="rotate(2 23 115)"/>
+    <rect x="11" y="130" width="26" height="10" rx="5"   fill="#f4e7d2" transform="rotate(-4 24 135)"/>
+  </g>
+</svg>

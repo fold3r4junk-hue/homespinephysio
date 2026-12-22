@@ -115,15 +115,13 @@ export function initApp() {
       preloaderFinished = true;
     } else {
       const numEl = preloader.querySelector('.preloader__num');
-      const axisEl = preloader.querySelector('.preloader__axis-fill');
       const start = performance.now();
-      const duration = 1500;
+      const duration = 3050;
       function stepPreloader(now) {
         const progress = Math.min((now - start) / duration, 1);
-        const eased = 1 - Math.pow(1 - progress, 2.4);
+        const eased = 1 - Math.pow(1 - progress, 1.85);
         const pct = Math.round(eased * 100);
         if (numEl) numEl.textContent = `${String(pct).padStart(3, '0')}%`;
-        if (axisEl) axisEl.style.setProperty('--intro-pct', `${pct}%`);
         if (progress < 1) {
           requestAnimationFrame(stepPreloader);
         } else {
@@ -131,7 +129,7 @@ export function initApp() {
             preloader.classList.add('is-done');
             preloaderFinished = true;
             spineCtrl.playDecompression();
-          }, 180);
+          }, 420);
         }
       }
       requestAnimationFrame(stepPreloader);

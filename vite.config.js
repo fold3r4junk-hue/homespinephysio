@@ -8,6 +8,7 @@ export default defineConfig({
       input: {
         main: resolve(import.meta.dirname, 'index.html'),
         contact: resolve(import.meta.dirname, 'contact.html'),
+        payments: resolve(import.meta.dirname, 'payments.html'),
         privacy: resolve(import.meta.dirname, 'privacy.html'),
         preston: resolve(import.meta.dirname, 'preston.html'),
         lancaster: resolve(import.meta.dirname, 'lancaster.html'),

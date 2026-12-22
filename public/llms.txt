@@ -61,6 +61,7 @@
 ## Direct Contact & Key Pages
 - **Website:** https://www.spinephysioathome.co.uk/
 - **Contact Page:** https://www.spinephysioathome.co.uk/contact.html
+- **Payments Page:** https://www.spinephysioathome.co.uk/payments.html
 - **Local Pages:** https://www.spinephysioathome.co.uk/preston.html · https://www.spinephysioathome.co.uk/lancaster.html · https://www.spinephysioathome.co.uk/chorley.html · https://www.spinephysioathome.co.uk/blackpool.html
 - **Privacy & Governance:** https://www.spinephysioathome.co.uk/privacy.html
 - **Telephone:** 07846 232699 (+44 7846 232699) · **Email:** hello@homespinephysio.com

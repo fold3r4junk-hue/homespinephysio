@@ -201,20 +201,23 @@ h4 {
 }
 
 /* ==========================================================================
-   Preloader (Fast, Meraia-style outline numeral reveal)
+   Choreographed H6-A Heritage Crest Splash Loader
+   Phase 1: 7 Spine levels glide into anatomical S-curve alignment
+   Phase 2: Left & right shield halves converge + roof-gable descends
    ========================================================================== */
 .preloader {
   position: fixed;
   inset: 0;
   z-index: 9000;
-  background: #1b2327;
+  background: radial-gradient(circle at 50% 44%, #10172b 0%, #020411 72%);
   color: var(--notte-ink);
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  gap: 14px;
-  transition: opacity 0.55s var(--ease-out), visibility 0.55s var(--ease-out);
+  gap: clamp(10px, 1.6vh, 16px);
+  padding: 24px;
+  transition: opacity 0.6s var(--ease-out), visibility 0.6s var(--ease-out);
 }
 
 .preloader.is-done {
@@ -223,49 +226,155 @@ h4 {
   pointer-events: none;
 }
 
-.preloader__kicker {
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.3em;
+.preloader__stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: crestBreath 0.75s var(--ease-out) 2.48s both;
+}
+
+.preloader__crest {
+  width: clamp(96px, 16vw, 144px);
+  height: auto;
+  overflow: visible;
+  filter: drop-shadow(0 10px 28px rgba(0, 0, 0, 0.45));
+}
+
+.preloader__crest .sp-lvl {
+  opacity: 0;
+  will-change: transform, opacity;
+}
+
+.preloader__crest .sp-lvl--7 { animation: spAlign7 0.82s var(--ease-out) 0.12s forwards; }
+.preloader__crest .sp-lvl--6 { animation: spAlign6 0.82s var(--ease-out) 0.24s forwards; }
+.preloader__crest .sp-lvl--5 { animation: spAlign5 0.90s var(--ease-out) 0.36s forwards; }
+.preloader__crest .sp-lvl--4 { animation: spAlign4 0.82s var(--ease-out) 0.48s forwards; }
+.preloader__crest .sp-lvl--3 { animation: spAlign3 0.82s var(--ease-out) 0.60s forwards; }
+.preloader__crest .sp-lvl--2 { animation: spAlign2 0.82s var(--ease-out) 0.72s forwards; }
+.preloader__crest .sp-lvl--1 { animation: spAlign1 0.82s var(--ease-out) 0.84s forwards; }
+
+.preloader__crest .sp-axis {
+  stroke-dasharray: 160;
+  stroke-dashoffset: 160;
+  opacity: 0;
+  animation: spAxisDraw 0.9s var(--ease-out) 0.88s forwards;
+}
+
+.preloader__crest .crest-left {
+  opacity: 0;
+  will-change: transform, opacity;
+  animation: crestFromLeft 0.92s var(--ease-out) 1.56s forwards;
+}
+
+.preloader__crest .crest-right {
+  opacity: 0;
+  will-change: transform, opacity;
+  animation: crestFromRight 0.92s var(--ease-out) 1.56s forwards;
+}
+
+.preloader__crest .crest-roof {
+  opacity: 0;
+  will-change: transform, opacity;
+  animation: crestFromTop 0.88s var(--ease-out) 1.92s forwards;
+}
+
+.preloader__crest .crest-fill {
+  opacity: 0;
+  animation: crestFillIn 0.65s ease 2.18s forwards;
+}
+
+@keyframes spAlign7 {
+  0%   { opacity: 0; transform: translate(-26px, 20px); }
+  100% { opacity: 1; transform: translate(0, 0); }
+}
+@keyframes spAlign6 {
+  0%   { opacity: 0; transform: translate(28px, 16px); }
+  100% { opacity: 1; transform: translate(0, 0); }
+}
+@keyframes spAlign5 {
+  0%   { opacity: 0; transform: translate(-30px, 10px) scale(0.86); filter: drop-shadow(0 0 0 rgba(200,16,46,0)); }
+  70%  { opacity: 1; filter: drop-shadow(0 0 14px rgba(200,16,46,0.9)); }
+  100% { opacity: 1; transform: translate(0, 0) scale(1); filter: drop-shadow(0 0 6px rgba(200,16,46,0.45)); }
+}
+@keyframes spAlign4 {
+  0%   { opacity: 0; transform: translate(28px, 4px); }
+  100% { opacity: 1; transform: translate(0, 0); }
+}
+@keyframes spAlign3 {
+  0%   { opacity: 0; transform: translate(-26px, -6px); }
+  100% { opacity: 1; transform: translate(0, 0); }
+}
+@keyframes spAlign2 {
+  0%   { opacity: 0; transform: translate(24px, -14px); }
+  100% { opacity: 1; transform: translate(0, 0); }
+}
+@keyframes spAlign1 {
+  0%   { opacity: 0; transform: translate(-22px, -20px); }
+  100% { opacity: 1; transform: translate(0, 0); }
+}
+
+@keyframes spAxisDraw {
+  0%   { opacity: 0; stroke-dashoffset: 160; }
+  20%  { opacity: 0.65; }
+  100% { opacity: 0.55; stroke-dashoffset: 0; }
+}
+
+@keyframes crestFromLeft {
+  0%   { opacity: 0; transform: translateX(-34px); }
+  100% { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes crestFromRight {
+  0%   { opacity: 0; transform: translateX(34px); }
+  100% { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes crestFromTop {
+  0%   { opacity: 0; transform: translateY(-28px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes crestFillIn {
+  0%   { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+@keyframes crestBreath {
+  0%   { transform: scale(1); filter: drop-shadow(0 0 0 rgba(255, 180, 105, 0)); }
+  50%  { transform: scale(1.035); filter: drop-shadow(0 0 22px rgba(255, 180, 105, 0.35)); }
+  100% { transform: scale(1); filter: drop-shadow(0 0 8px rgba(255, 180, 105, 0.14)); }
+}
+
+.preloader__brand {
+  font-size: clamp(14px, 2.2vw, 20px);
+  font-weight: 800;
+  letter-spacing: 0.28em;
   text-transform: uppercase;
-  color: var(--notte-eyebrow);
+  color: var(--notte-ink);
+  opacity: 0;
+  animation: preloaderFadeUp 0.72s var(--ease-out) 1.98s forwards;
+}
+
+@keyframes preloaderFadeUp {
+  0%   { opacity: 0; transform: translateY(8px); }
+  100% { opacity: 1; transform: translateY(0); }
 }
 
 .preloader__num {
-  font-size: clamp(56px, 10vw, 128px);
-  font-weight: 800;
-  letter-spacing: -0.04em;
+  font-size: clamp(24px, 3.2vw, 36px);
+  font-weight: 700;
+  letter-spacing: 0.12em;
   line-height: 1;
-  color: transparent;
-  -webkit-text-stroke: 1.5px rgba(244, 231, 210, 0.85);
+  color: var(--notte-eyebrow);
+  font-variant-numeric: tabular-nums;
 }
 
 .preloader__sub {
-  font-size: 13px;
+  font-size: clamp(11px, 1.2vw, 13px);
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--notte-ink-3);
-}
-
-/* Option A: "The Decompression" Golden Spine-Axis Fill inside Preloader */
-.preloader__axis {
-  position: relative;
-  width: 3px;
-  height: 76px;
-  border-radius: 999px;
-  background: rgba(255, 180, 105, 0.16);
-  overflow: hidden;
-  margin-bottom: 6px;
-}
-
-.preloader__axis-fill {
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  height: var(--intro-pct, 0%);
-  background: linear-gradient(0deg, #c8102e 0%, #ff8a1f 55%, #fff5e6 100%);
-  box-shadow: 0 0 14px rgba(255, 138, 31, 0.85);
+  text-align: center;
 }
 
 /* ==========================================================================
@@ -305,14 +414,44 @@ html.is-night .testata.is-scrolled {
 }
 
 .marchio {
-  font-size: clamp(13px, 1.5vw, 22px);
+  font-size: clamp(13px, 1.45vw, 20px);
   font-weight: 800;
-  letter-spacing: clamp(0.1em, 0.24em, 0.28em);
+  letter-spacing: clamp(0.1em, 0.22em, 0.26em);
   text-transform: uppercase;
   display: inline-flex;
   align-items: center;
-  gap: 0.15em;
+  gap: clamp(8px, 0.9vw, 13px);
   white-space: nowrap;
+}
+
+.marchio__crest {
+  height: clamp(28px, 2.8vw, 38px);
+  width: auto;
+  flex-shrink: 0;
+  display: block;
+}
+
+.marchio__crest .crest-body {
+  fill: var(--elevated);
+}
+
+.marchio__crest .crest-trim {
+  stroke: var(--sanguigna);
+}
+
+html.is-night .marchio__crest .crest-body,
+.marchio--night .marchio__crest .crest-body {
+  fill: var(--notte-surface);
+}
+
+html.is-night .marchio__crest .crest-trim,
+.marchio--night .marchio__crest .crest-trim {
+  stroke: var(--notte-eyebrow);
+}
+
+.marchio__text {
+  display: inline-flex;
+  align-items: center;
 }
 
 .marchio__red {
@@ -1921,6 +2060,33 @@ html.js-tabs .town-detail:not(.is-active) {
   background: #fff8f8;
 }
 
+/* Payments Page Grids */
+.payment-methods-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(20px, 2.5vw, 32px);
+}
+
+.payment-card {
+  background: var(--elevated);
+  border: 1px solid var(--hairline-soft);
+  border-top: 2px solid var(--sanguigna);
+  padding: clamp(24px, 2.8vw, 34px);
+  border-radius: var(--radius-card);
+}
+
+.payment-terms-box {
+  margin-top: clamp(36px, 4.5vw, 56px);
+  padding: clamp(26px, 3.4vw, 44px);
+  background: var(--elevated);
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius-card);
+  display: grid;
+  grid-template-columns: 1.35fr 0.85fr;
+  gap: clamp(24px, 4vw, 56px);
+  align-items: start;
+}
+
 /* ==========================================================================
    Meraia-Inspired Golden Scroll Indicators & Dynamic Section Transitions
    - Left vertical glowing golden scroll filament
@@ -2269,6 +2435,8 @@ html.reduced-motion .manifesto__fill {
   .red-flags-grid,
   .area-panel,
   .specialist-grid,
+  .payment-methods-grid,
+  .payment-terms-box,
   .contact-grid,
   .drawer__grid {
     grid-template-columns: 1fr;

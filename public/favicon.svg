@@ -1,7 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#253036"/>
-  <rect x="4" y="4" width="56" height="56" rx="11" fill="none" stroke="#a35641" stroke-width="1.5" opacity="0.65"/>
-  <circle cx="32" cy="15" r="3.2" fill="#c8102e"/>
-  <path d="M32 22 C35.5 27, 28.5 34, 32 41 C34 45, 31 48, 32 51" fill="none" stroke="#f4efe6" stroke-width="3.6" stroke-linecap="round"/>
-  <path d="M24 26 H40 M25 34 H39 M26 42 H38" stroke="#ffb469" stroke-width="2" stroke-linecap="round" opacity="0.9"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 124 168" width="124" height="168">
+  <!-- H6-A Heritage Crest (Favicon / Light) -->
+  <path d="M 12 24 C 38 12, 86 12, 112 24 L 112 84 C 112 119, 86 142, 62 154 C 38 142, 12 119, 12 84 Z"
+        fill="#fffdf8" stroke="#253036" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M 12 24 C 38 12, 86 12, 112 24 L 112 54 L 62 27 L 12 54 Z" fill="#253036"/>
+  <path d="M 13 54 L 62 27 L 111 54" fill="none" stroke="#a35641" stroke-width="3.5" stroke-linejoin="round"/>
+  <g transform="translate(46, 51) scale(0.60)">
+    <rect x="12" y="4"   width="24" height="10" rx="5"   fill="#253036" transform="rotate(-7 24 9)"/>
+    <rect x="13" y="23"  width="28" height="11" rx="5.5" fill="#253036" transform="rotate(-10 27 28)"/>
+    <rect x="10" y="43"  width="32" height="12" rx="6"   fill="#253036" transform="rotate(-3 26 49)"/>
+    <rect x="5"  y="64"  width="36" height="13" rx="6.5" fill="#253036" transform="rotate(6 23 70)"/>
+    <rect x="3"  y="86"  width="40" height="14" rx="7"   fill="#c8102e" transform="rotate(8 23 93)"/>
+    <rect x="6"  y="109" width="35" height="12" rx="6"   fill="#253036" transform="rotate(2 23 115)"/>
+    <rect x="11" y="130" width="26" height="10" rx="5"   fill="#253036" transform="rotate(-4 24 135)"/>
+  </g>
 </svg>
