@@ -201,7 +201,9 @@ export function initApp() {
     });
     textBtns.forEach((btn) => {
       btn.setAttribute('aria-pressed', String(largeText));
-      btn.setAttribute('title', largeText ? 'Standard text size' : 'Larger text');
+      btn.setAttribute('title', largeText ? 'Make text smaller (standard size)' : 'Make text larger');
+      btn.setAttribute('aria-label', largeText ? 'Make text smaller' : 'Make text larger');
+      btn.textContent = largeText ? 'A−' : 'A+';
     });
   }
 
