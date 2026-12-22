@@ -285,10 +285,10 @@ h4 {
 }
 
 .testata.is-scrolled {
-  background: linear-gradient(180deg, rgba(244, 239, 230, 0.94) 0%, rgba(244, 239, 230, 0.78) 100%);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  border-bottom: 1px solid rgba(163, 86, 65, 0.14);
+  background: rgba(244, 239, 230, 0.96);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(163, 86, 65, 0.16);
 }
 
 html.is-night .testata {
@@ -296,8 +296,8 @@ html.is-night .testata {
 }
 
 html.is-night .testata.is-scrolled {
-  background: linear-gradient(180deg, rgba(2, 4, 17, 0.9) 0%, rgba(2, 4, 17, 0.7) 100%);
-  border-bottom: 1px solid rgba(224, 143, 114, 0.16);
+  background: rgba(2, 4, 17, 0.94);
+  border-bottom: 1px solid rgba(224, 143, 114, 0.18);
 }
 
 .marchio {
@@ -557,8 +557,8 @@ html.is-night .pill--dark:hover {
   min-height: 100dvh;
   display: flex;
   align-items: center;
-  padding-top: calc(clamp(96px, 12vh, 140px) + env(safe-area-inset-top, 0px));
-  padding-bottom: clamp(96px, 12vh, 136px);
+  padding-top: calc(clamp(82px, 10vh, 110px) + env(safe-area-inset-top, 0px));
+  padding-bottom: clamp(48px, 6vh, 76px);
   overflow: hidden;
 }
 
@@ -591,9 +591,9 @@ html.is-night .pill--dark:hover {
 }
 
 .hero__three-sentences {
-  margin-top: clamp(22px, 2.8vw, 34px);
-  font-size: clamp(17px, 1.35vw, 20px);
-  line-height: 1.62;
+  margin-top: clamp(18px, 2.2vw, 28px);
+  font-size: clamp(16px, 1.28vw, 19px);
+  line-height: 1.58;
   color: var(--testo-2);
   max-width: 60ch;
 }
@@ -603,7 +603,7 @@ html.is-night .pill--dark:hover {
 }
 
 .hero__ctas {
-  margin-top: clamp(28px, 3.2vw, 42px);
+  margin-top: clamp(22px, 2.6vw, 34px);
   display: flex;
   flex-wrap: wrap;
   gap: 14px;
@@ -611,12 +611,12 @@ html.is-night .pill--dark:hover {
 }
 
 .hero__trust-strip {
-  margin-top: clamp(32px, 4vw, 52px);
-  padding-top: 20px;
+  margin-top: clamp(24px, 3vw, 38px);
+  padding-top: 18px;
   border-top: 1px solid var(--hairline);
   display: flex;
   flex-wrap: wrap;
-  gap: 14px 28px;
+  gap: 10px 26px;
   font-size: 13px;
   font-weight: 600;
   color: var(--testo-2);
@@ -678,10 +678,15 @@ html.is-night .pill--dark:hover {
    ========================================================================== */
 .section-head {
   display: grid;
-  grid-template-columns: 1.2fr 1fr;
+  grid-template-columns: 1.1fr 1fr;
   gap: clamp(20px, 4vw, 60px);
-  align-items: end;
-  margin-bottom: clamp(44px, 5.5vw, 76px);
+  align-items: start;
+  margin-bottom: clamp(40px, 5vw, 68px);
+}
+
+.section-head .lead {
+  margin: 0;
+  padding-top: clamp(0px, 2.4vw, 34px);
 }
 
 .conditions-grid {
@@ -764,6 +769,88 @@ html.is-night .pill--dark:hover {
   border: 1px solid rgba(163, 86, 65, 0.28);
   color: var(--testo);
   background: rgba(244, 239, 230, 0.7);
+}
+
+/* Editorial 2-Column Expertise & 13-Condition List */
+.expertise-split {
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+  gap: clamp(28px, 4.5vw, 68px);
+  align-items: start;
+}
+
+.expertise-list-card {
+  background: var(--elevated);
+  border: 1px solid var(--hairline);
+  border-top: 3px solid var(--rosso);
+  padding: clamp(24px, 3vw, 40px);
+  border-radius: var(--radius-card);
+}
+
+.conditions-numbered {
+  margin: 0;
+  padding-left: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: var(--testo);
+  font-size: 15.5px;
+  line-height: 1.45;
+}
+
+.conditions-numbered li::marker {
+  color: var(--rosso);
+  font-weight: 800;
+}
+
+/* Independent Medico-Legal Services & Process 2-Column Grid */
+.ml-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(24px, 3.5vw, 48px);
+  margin-top: clamp(28px, 3.5vw, 44px);
+}
+
+.ml-col {
+  background: var(--elevated);
+  border: 1px solid var(--hairline-soft);
+  border-top: 2px solid var(--sanguigna);
+  padding: clamp(24px, 3vw, 40px);
+  border-radius: var(--radius-card);
+}
+
+.ml-list,
+.ml-process {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  font-size: 15px;
+  color: var(--testo-2);
+}
+
+.ml-list li,
+.ml-process li {
+  padding-left: 18px;
+  position: relative;
+}
+
+.ml-list li::before,
+.ml-process li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.62em;
+  width: 8px;
+  height: 1.5px;
+  background: var(--rosso);
+}
+
+.ml-list strong,
+.ml-process strong {
+  color: var(--testo);
 }
 
 /* Interactive "Where Does It Hurt?" Spine Region Explorer */
@@ -877,7 +964,7 @@ html.js-tabs .town-detail:not(.is-active) {
 /* Visible Patient & Referrer FAQ Accordion (Meraia editorial hairline style) */
 .faq-list {
   border-top: 1px solid var(--hairline);
-  max-width: 960px;
+  width: 100%;
 }
 
 .faq-item {
@@ -918,7 +1005,7 @@ html.js-tabs .town-detail:not(.is-active) {
 .faq-item p {
   margin: 14px 0 0;
   color: var(--testo-2);
-  max-width: 70ch;
+  max-width: 82ch;
 }
 
 .region-panel__code {
@@ -1029,26 +1116,26 @@ html.js-tabs .town-detail:not(.is-active) {
    ========================================================================== */
 .split-grid {
   display: grid;
-  grid-template-columns: 1.05fr 1fr;
-  gap: clamp(32px, 5vw, 84px);
+  grid-template-columns: 1fr 1.05fr;
+  gap: clamp(32px, 5vw, 76px);
   align-items: start;
 }
 
 .consultant-portrait {
-  margin: 0 0 26px;
+  margin: 0 0 22px;
   background: var(--elevated);
   border: 1px solid var(--hairline);
   border-top: 3px solid var(--rosso);
   border-radius: var(--radius-card);
   overflow: hidden;
-  max-width: 420px;
+  max-width: 360px;
 }
 
 .consultant-portrait img {
   width: 100%;
-  aspect-ratio: 4 / 4.2;
+  aspect-ratio: 4 / 3.7;
   object-fit: cover;
-  object-position: center 15%;
+  object-position: center 10%;
   display: block;
 }
 
@@ -1373,9 +1460,9 @@ html.js-tabs .town-detail:not(.is-active) {
   padding-top: clamp(44px, 5vw, 72px);
   border-top: 1px solid var(--hairline);
   display: grid;
-  grid-template-columns: 1.1fr 0.9fr;
-  gap: clamp(28px, 4vw, 64px);
-  align-items: center;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: clamp(28px, 4vw, 60px);
+  align-items: start;
 }
 
 .town-tabs {
@@ -1423,6 +1510,8 @@ html.js-tabs .town-detail:not(.is-active) {
   border: 1px solid var(--hairline);
   border-radius: var(--radius-card);
   padding: 20px;
+  position: sticky;
+  top: 108px;
 }
 
 .map-node {
@@ -1459,7 +1548,8 @@ html.js-tabs .town-detail:not(.is-active) {
 }
 
 .specialist-card {
-  background: var(--avorio);
+  background: var(--elevated);
+  border: 1px solid var(--hairline-soft);
   border-top: 2px solid var(--sanguigna);
   padding: clamp(28px, 3.2vw, 44px);
   border-radius: var(--radius-card);
@@ -1479,11 +1569,15 @@ html.js-tabs .town-detail:not(.is-active) {
 
 .pub-item {
   display: grid;
-  grid-template-columns: 110px 1fr auto;
+  grid-template-columns: 148px 1fr 185px;
   gap: 16px 28px;
   padding-block: clamp(22px, 2.5vw, 30px);
   border-bottom: 1px solid var(--hairline-soft);
   align-items: start;
+}
+
+.pub-item > :last-child {
+  text-align: right;
 }
 
 .pub-item__year {
@@ -1567,7 +1661,7 @@ html.js-tabs .town-detail:not(.is-active) {
   color: var(--notte-ink);
   overflow: hidden;
   padding-top: clamp(84px, 11vw, 152px);
-  padding-bottom: calc(clamp(48px, 6vw, 84px) + env(safe-area-inset-bottom, 0px));
+  padding-bottom: calc(clamp(64px, 7vw, 96px) + env(safe-area-inset-bottom, 0px));
 }
 
 #starfield-canvas {
@@ -1805,6 +1899,79 @@ html.js-tabs .town-detail:not(.is-active) {
    - Floating glowing golden SCROLL pill (click to advance section)
    - Diagonal sweeping golden light-blade on section transitions
    ========================================================================== */
+/* Left-Side Interactive Golden Menu Rail (replaces passive vertical bar) */
+.golden-menu-rail {
+  position: fixed;
+  top: 50%;
+  left: clamp(8px, 1.4vw, 22px);
+  transform: translateY(-50%);
+  z-index: 700;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 7px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 152, 64, 0.45);
+  background: rgba(255, 252, 246, 0.86);
+  color: var(--testo);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  box-shadow: 0 4px 20px rgba(255, 138, 31, 0.22);
+  transition: transform 0.25s var(--ease-out), box-shadow 0.25s ease, background-color 0.3s ease, color 0.3s ease;
+}
+
+.golden-menu-rail:hover {
+  transform: translateY(-50%) scale(1.04);
+  box-shadow: 0 6px 26px rgba(255, 138, 31, 0.38);
+}
+
+.golden-menu-rail__track {
+  position: relative;
+  width: 4px;
+  height: clamp(110px, 22vh, 210px);
+  border-radius: 999px;
+  background: rgba(255, 160, 74, 0.2);
+  overflow: hidden;
+}
+
+.golden-menu-rail__fill {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: var(--scroll-pct, 12%);
+  min-height: 22px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #ffb469 0%, #fff5e6 60%, #ff8a1f 100%);
+  box-shadow: 0 0 10px rgba(255, 138, 31, 0.85);
+}
+
+.golden-menu-rail__label {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: inherit;
+}
+
+html.is-night .golden-menu-rail {
+  background: rgba(10, 15, 32, 0.86);
+  color: var(--notte-ink);
+  border-color: rgba(255, 180, 105, 0.5);
+}
+
+.contact-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--rosso);
+  box-shadow: 0 0 8px rgba(200, 16, 46, 0.7);
+  flex-shrink: 0;
+}
+
 .golden-rail-left {
   position: fixed;
   top: clamp(86px, 11vh, 116px);
@@ -1867,7 +2034,6 @@ html.js-tabs .town-detail:not(.is-active) {
   box-shadow:
     0 0 10px rgba(255, 138, 31, 0.8),
     0 0 24px rgba(255, 180, 105, 0.55);
-  transition: width 0.08s linear;
 }
 
 .golden-rail-bottom__fill::after {
@@ -1885,12 +2051,11 @@ html.js-tabs .town-detail:not(.is-active) {
     0 0 22px 5px rgba(255, 180, 105, 0.6);
 }
 
-/* Floating Glowing Golden SCROLL Pill (Meraia bottom-center signature) */
+/* Floating Glowing Golden Contact Pill — anchored bottom-right so it never crosses mid-screen text */
 .golden-scroll-pill {
   position: fixed;
-  left: 50%;
+  right: clamp(18px, 2.4vw, 34px);
   bottom: calc(20px + env(safe-area-inset-bottom, 0px));
-  transform: translateX(-50%);
   z-index: 720;
   display: inline-flex;
   align-items: center;
@@ -1898,7 +2063,7 @@ html.js-tabs .town-detail:not(.is-active) {
   padding: 9px 18px;
   border-radius: 999px;
   border: 1px solid rgba(255, 152, 64, 0.55);
-  background: rgba(255, 252, 246, 0.92);
+  background: rgba(255, 252, 246, 0.94);
   color: var(--testo);
   font-size: 11px;
   font-weight: 800;
@@ -1909,11 +2074,11 @@ html.js-tabs .town-detail:not(.is-active) {
   box-shadow:
     0 6px 24px rgba(255, 138, 31, 0.28),
     0 0 18px rgba(255, 180, 105, 0.36);
-  transition: opacity 0.35s var(--ease-out), transform 0.35s var(--ease-out), background-color 0.35s ease, color 0.35s ease;
+  transition: opacity 0.3s var(--ease-out), transform 0.3s var(--ease-out), background-color 0.3s ease, color 0.3s ease;
 }
 
 .golden-scroll-pill:hover {
-  transform: translateX(-50%) translateY(-2px);
+  transform: translateY(-2px);
   box-shadow:
     0 10px 30px rgba(255, 138, 31, 0.42),
     0 0 26px rgba(255, 180, 105, 0.52);
@@ -1922,7 +2087,7 @@ html.js-tabs .town-detail:not(.is-active) {
 .golden-scroll-pill.is-hidden {
   opacity: 0;
   pointer-events: none;
-  transform: translateX(-50%) translateY(14px);
+  transform: translateY(14px);
 }
 
 html.is-night .golden-scroll-pill {
@@ -1960,55 +2125,28 @@ html.is-night .golden-scroll-pill {
   100% { transform: translate(-50%, 0); opacity: 0; }
 }
 
-/* Section-to-Section Kinetic Stage Transition (only hides when JS is active) */
-html.js-anim .section-stage {
-  will-change: transform, opacity;
-  transition:
-    opacity 0.85s var(--ease-out),
-    transform 0.95s var(--ease-out);
-}
-
-html.js-anim .section-stage.is-pending {
-  opacity: 0.16;
-  transform: translateY(44px) scale(0.982);
-}
-
-html.js-anim .section-stage.is-active {
-  opacity: 1;
-  transform: translateY(0) scale(1);
-}
-
 /* Hide legacy hero scroll cue since floating golden pill replaces it cleanly */
 .scroll-cue {
   display: none !important;
 }
 
 @media (max-width: 680px) {
-  .golden-rail-left {
-    left: 6px;
-    width: 3.5px;
-    top: 76px;
-    bottom: 64px;
+  .golden-menu-rail {
+    display: none;
   }
   .golden-scroll-pill {
-    padding: 8px 15px;
+    right: 14px;
+    padding: 8px 14px;
     font-size: 10px;
     bottom: calc(14px + env(safe-area-inset-bottom, 0px));
   }
 }
 
-html.reduced-motion .section-stage.is-pending {
-  opacity: 1;
-  transform: none;
-}
-
-/* ==========================================================================
-   Scroll Reveal Animations & Reduced Motion (Progressive JS-only)
-   ========================================================================== */
+/* Crisp, synchronous scroll reveal (no section-level scaling/tilting lag) */
 html.js-anim .reveal {
   opacity: 0;
-  transform: translateY(24px);
-  transition: opacity 0.75s var(--ease-out), transform 0.75s var(--ease-out);
+  transform: translateY(14px);
+  transition: opacity 0.45s var(--ease-out), transform 0.45s var(--ease-out);
 }
 
 html.js-anim .reveal.is-in {
@@ -2092,6 +2230,8 @@ html.reduced-motion .manifesto__fill {
   .section-head,
   .conditions-grid,
   .condition-card--wide,
+  .expertise-split,
+  .ml-grid,
   .region-explorer__body,
   .region-panel,
   .split-grid,
@@ -2107,6 +2247,18 @@ html.reduced-motion .manifesto__fill {
   .pub-item {
     grid-template-columns: 1fr;
     gap: 8px;
+  }
+
+  .pub-item > :last-child {
+    text-align: left;
+  }
+
+  .section-head .lead {
+    padding-top: 0;
+  }
+
+  .lancashire-map {
+    position: static;
   }
 
   .drawer__nav {

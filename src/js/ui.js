@@ -138,17 +138,18 @@ export function initApp() {
     }
   }
 
-  // 3. Lenis Smooth Scroll
+  // 3. Lenis Smooth Scroll (snappy, synchronous feel)
   let lenis = null;
   let lenisRaf = null;
 
   function startLenis() {
     if (reducedMotion || lenis) return;
     lenis = new Lenis({
-      duration: 1.08,
+      duration: 0.78,
       easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
       smoothWheel: true,
     });
+    lenis.on('scroll', onScroll);
     function raf(time) {
       if (!lenis) return;
       lenis.raf(time);
@@ -269,42 +270,11 @@ export function initApp() {
     });
   });
 
-  // 7. Header Scroll, Golden Rails, Stage Transitions & Day-to-Night Inversion
+  // 7. Header Scroll, Golden Rails, Floating Contact Pill & Day-to-Night Inversion
   const header = document.querySelector('.testata');
   const notteSection = document.getElementById('notte');
+  const contactPill = document.getElementById('golden-contact-pill');
   const manifestoLines = document.querySelectorAll('.manifesto__line');
-  const scrollPill = document.getElementById('golden-scroll-pill');
-  const sections = Array.from(document.querySelectorAll('main > section'));
-
-  const stagedSections = sections.slice(1);
-  if ('IntersectionObserver' in window && stagedSections.length) {
-    stagedSections.forEach((sec) => sec.classList.add('section-stage', 'is-pending'));
-    const stageObserver = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.remove('is-pending');
-            entry.target.classList.add('is-active');
-          }
-        });
-      },
-      { threshold: 0.08, rootMargin: '0px 0px -60px 0px' }
-    );
-    stagedSections.forEach((sec) => stageObserver.observe(sec));
-  }
-
-  if (scrollPill && sections.length) {
-    scrollPill.addEventListener('click', () => {
-      const currentY = window.scrollY + 90;
-      const next = sections.find((sec) => sec.offsetTop > currentY);
-      if (!next) return;
-      if (lenis) {
-        lenis.scrollTo(next, { offset: -56 });
-      } else {
-        next.scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth' });
-      }
-    });
-  }
 
   function onScroll() {
     const scrollY = window.scrollY;
@@ -316,12 +286,14 @@ export function initApp() {
     if (header) {
       header.classList.toggle('is-scrolled', scrollY > 36);
     }
+    let inNotte = false;
     if (notteSection) {
       const rect = notteSection.getBoundingClientRect();
       html.classList.toggle('is-night', rect.top <= 72);
+      inNotte = rect.top <= window.innerHeight * 0.78;
     }
-    if (scrollPill) {
-      scrollPill.classList.toggle('is-hidden', progress > 0.93);
+    if (contactPill) {
+      contactPill.classList.toggle('is-hidden', scrollY < 260 || inNotte);
     }
 
     if (!reducedMotion && manifestoLines.length) {
@@ -340,7 +312,7 @@ export function initApp() {
   onScroll();
   window.addEventListener('scroll', onScroll, { passive: true });
 
-  // 8. Scroll Reveal Observer
+  // 8. Scroll Reveal Observer (fast, synchronous threshold)
   const revealEls = document.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window && revealEls.length) {
     const io = new IntersectionObserver(
@@ -352,7 +324,7 @@ export function initApp() {
           }
         });
       },
-      { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
+      { threshold: 0.04, rootMargin: '0px 0px -10px 0px' }
     );
     revealEls.forEach((elNode) => io.observe(elNode));
   } else {

@@ -1,41 +1,66 @@
-# HomeSpinePhysio — Consultant Spinal Physiotherapy at Home
+# HomeSpinePhysio (www.spinephysioathome.co.uk) — Specialist Spinal Physiotherapy at Home
 
-> HomeSpinePhysio brings consultant-level spinal physiotherapy directly to patients' homes across Lancashire and South Cumbria. Led by Mr Poorna P Veerappa, MSc, BSc, MCSP (Consultant Physiotherapist in Spinal Orthopaedics; HCPC PH67830; CSP 073151), the practice diagnoses and treats sciatica, lumbar disc prolapse, mechanical low back pain, spinal stenosis, spinal fractures, neck pain, and post-surgical spinal recovery.
+> HomeSpinePhysio (trading name of Lancashire MSK & Spine Solutions Limited, Company No. 15696991) brings 17 years of specialist spinal and complex post-surgical physiotherapy expertise directly to patients' homes across Lancashire and South Cumbria.
 
-## Clinician & Credentials
-- **Clinician:** Mr Poorna P Veerappa, MSc, BSc, MCSP
-- **Role:** Consultant Physiotherapist in Spinal Orthopaedics; non-surgical spinal lead within the spinal orthopaedic team at a large NHS teaching hospital and trauma centre (Preston) since 2010
-- **Qualifications:** BSc Physiotherapy (1997), MSc Neuroscience (2002), trained in spinal radiology (MRI, CT, X-ray interpretation)
-- **Statutory Registration:** Health and Care Professions Council (HCPC) — `PH67830` (https://www.hcpc-uk.org/check-the-register/)
-- **Professional Body:** Chartered Society of Physiotherapy (CSP / MCSP) — `073151` (Lancashire branch)
-- **Professional Indemnity & Public Liability Insurance:** £7,500,000 Medical Professional Liability (£10,000,000 annual aggregate) & £10,000,000 Public Liability via the CSP Insurance Scheme (James Hallam Pro Med / Broker at Lloyd's; period 1 July 2026 – 30 June 2027)
-- **Research & Education:** Executive Member, Society for Back Pain Research (SBPR, https://www.sbpr.info/); creator of clinical learning packages on cauda equina syndrome and osteoporotic spinal fractures
-- **Expert Witness:** 10 years' experience preparing independent medico-legal spinal reports and attending solicitor and barrister case conferences
+## Clinician & Safeguarding
+- **Clinician:** Mr Poorna P Veerappa, MSc, BSc, MCSP — Consultant Physiotherapist in Spinal Orthopaedics (July 2026 – present); Non-Surgical Spinal Lead (2024 onwards); Advanced Spinal Physiotherapist (2010–2026) at a large teaching hospital and major trauma centre
+- **Qualifications:** BSc Physiotherapy (1997), MPT (MSc Physiotherapy in Neurosciences, 2002), qualified to interpret spinal MRI scans, author of spinal physiotherapy guidelines
+- **Safeguarding & Regulation:** Annual Enhanced DBS Checked; HCPC Registered Physiotherapist (UK); Chartered Society of Physiotherapy member (MCSP); full professional & public liability indemnity cover (details provided on request); ICO Registered Data Controller
+- **Research & Education:** Executive Member, Society for Back Pain Research (SBPR, 2025 onwards); co-author of the Cauda Equina Syndrome e-learning package (published 2019, updated December 2025)
+- **Expert Witness:** 10 years' experience in independent medico-legal spinal reporting, joint statements, case conferences, and national home reviews of complex physio-legal cases
+- **Legal Entity:** Lancashire MSK & Spine Solutions Limited (Company No. 15696991, registered in England & Wales), 20 Mannin Way, Lancaster Business Park, Caton Road, Lancaster, United Kingdom, LA1 3SW
+
+## Spinal Conditions Assessed & Supported Through Physiotherapy
+1. Mechanical low back pain
+2. Lumbar disc prolapse and sciatica
+3. Neck pain
+4. Arm pain (cervical nerve-related)
+5. Thoracic pain due to poor posture
+6. Physiotherapy assessment and symptom support for adult and adolescent scoliosis
+7. Spinal pain and rehabilitation following spinal surgery
+8. Persistent pain and physiotherapy rehabilitation following osteoporotic spinal fractures
+9. Low back and leg pain due to spinal stenosis
+10. Whiplash injury and lower back soft-tissue injury following road traffic accidents
+11. Neurological physiotherapy following spinal cord injury in adults
+12. Traumatic spinal fracture rehabilitation
+13. Back pain rehabilitation following spinal infections
+
+## Selected Spinal Research & International Abstracts
+- **Global Spine Congress (AO Spine, Yokohama) & Global Spine Journal Special Supplement (Abstract No. AGS27/3783):** "Beyond Metastatic Spinal Cord Compression: Diagnostic Spectrum and Yield of Emergency Whole-Spine MRI for Suspected MSCC" — retrospective analysis of 400 emergency whole-spine MRIs (382 classified); MSCC identified in 19.6% and clinically significant spinal pathology in 98.7%.
+- **Orthopaedic Proceedings (October 2026) — Zehong Chen, P. Veerappa, M. Vadhva:** "Royal Preston Hospital Virtual Spine Advisory Service" — multidisciplinary virtual triage redirecting 37.5% of referrals away from unnecessary surgical appointments into conservative care.
+- **EUROSPINE 2025 (Copenhagen, Abstract 001002) & 36th Annual Meeting of the Cervical Spine Research Society – Europe (Paris, 2020, Abstract ID 57) — M. Vadhva, P. Veerappa:** "Appreciable and Sustained Improvement in European Myelopathy Scores (EMS) following Anterior Cervical Surgery for Degenerative Cervical Spondylotic Myelopathy (DCSM)" — 5-year prospective British Spine Registry cohort (n = 100) showing sustained EMS improvement (12.6 to 14.4) and 69% PROMs improvement.
+- **GIRFT Urgent MSK Triage Retrospective Analysis:** "MRI Findings and Referral Outcomes in Suspected Cauda Equina Syndrome Presenting After Two Weeks" — 112 urgent referrals (111 MRI-scanned); CES confirmed in 4.5% (1 in 22) and significant pathology requiring escalation in 36.0%.
+
+## National Speaking, Webinars & Clinical Education
+- **INNEG (Clinical Negligence Experts Group) Expert Webinar:** "Cauda Equina Syndrome" — https://www.inneg.co.uk/resource-centre/webinars/cauda-equina-syndrome-poorna-veerappa-advanced-spinal-physiotherapist
+- **Cauda Equina Champions Charity & Irwin Mitchell Workshop (Glasgow, September 2025) — Invited Speaker:** "Persistent & New Symptoms After Cauda Equina Syndrome Surgery — Incidence & Possible Causes"
+- **Stoke Mandeville / NSIC & Cauda Equina Champions Charity MDT Conference — Invited Speaker:** "Role of a Standard Assessment Form in ED" (The MDT Approach to Cauda Equina)
+- **Cauda Equina Syndrome Blended E-Learning Package & Regional Digital Assessment Tool:** Co-authored by Poorna Veerappa, Jenny Caroll and Mr Manoj Khatri (published June 2019; updated December 2025), aligned with the GIRFT National CES Pathway
+
+## Accessible Patient Safety Resources (Cauda Equina Syndrome)
+- **Cauda Equina Champions Charity — Easy Read Booklet:** https://www.championscharity.org.uk/easy-read-booklet/#flipbook-df_2986/1/
+- **MACP — Multi-Language Cauda Equina Information Cards (32 Languages):** https://www.macpweb.org/learning-resources/cauda-equina-information-cards.aspx
+- **GIRFT National Cauda Equina Syndrome Interactive Pathway:** https://gettingitrightfirsttime.co.uk/interactive-pathway-to-help-diagnose-and-treat-cauda-equina-syndrome-without-delay-is-now-live/
+- **CSP — Managing Your Back Pain at Home:** https://www.csp.org.uk/conditions/managing-pain-home/managing-your-back-pain
 
 ## Services & Transparent Fees (GBP)
-- **Initial Consultant Home Spinal Assessment (60 minutes):** £125 — includes home visit travel within covered areas, clinical history, spinal & neurological examination, plain-language diagnosis, and tailored home rehabilitation programme.
-- **Follow-Up Home Treatment (30 minutes):** £110 — includes targeted hands-on treatment where appropriate, progressed home exercise programme, and recovery review.
-- **Seamless Onward Spine Care:** Case-by-case arrangement of MRI, CT, or X-ray scans (imaging provider costs explained upfront), plain-language scan interpretation by Mr Veerappa, and onward referral for spinal injections or surgical opinion with consultants at Spire private hospitals if physiotherapy alone is not sufficient.
-- **Medico-Legal Spinal Reports & Case Conferences:** By individual quotation (agreed in writing prior to instruction).
-- **Spinal Occupational Health Assessments:** By individual quotation for employers, HR, and occupational health teams (fitness for work, return-to-work planning, workplace adjustments).
+- **Initial Home Spinal Assessment (60 minutes):** £125 (no separate travel charges within covered areas; flexible cancellation with no charge)
+- **Follow-Up Home Treatment (30 minutes):** £110
+- **Spinal Pain from Repetitive Strain (Workplace & Sports Injuries):** Workplace spinal assessment and one-to-one or group exercise therapy — by quotation
+- **Independent Medico-Legal Reports:** Structured assessments, national home reviews of complex cases, joint statements, and case conferences — by quotation
 
 ## Geographical Coverage (Lancashire & South Cumbria)
-- **Preston (PR1–PR5):** Fulwood, Penwortham, Ashton-on-Ribble, Ribbleton, Longton & surrounding villages
-- **Lancaster (LA1–LA2):** Bowerham, Scotforth, Galgate, Halton, Caton & surrounding villages
-- **Chorley (PR6–PR7):** Chorley, Euxton, Buckshaw Village, Eccleston, Clayton-le-Woods & surrounding areas
-- **Blackpool (FY1–FY5):** Bispham, South Shore, Layton, Marton, Thornton-Cleveleys & surrounding areas
-- **Morecambe (LA3–LA4):** Heysham, Bare, Torrisholme, Bolton-le-Sands, Carnforth & surrounding areas
-- **Kendal (LA8–LA9):** Oxenholme, Burneside, Staveley, Natland, Milnthorpe & South Cumbria
-- **Kirkham (PR4):** Wesham, Freckleton, Warton, Wrea Green, Elswick & the Fylde
-
-## Clinical Safety & Emergency Disclaimer
-HomeSpinePhysio is not an emergency service. Patients with **Cauda Equina Syndrome** red flags (new bladder or bowel dysfunction, saddle numbness around the buttocks/genitals/inner thighs, bilateral sciatica, progressive leg weakness/foot drop, or sudden sexual dysfunction) must call **999** or attend **A&E** immediately.
+- **Preston (PR1–PR5):** Fulwood, Penwortham, Ashton-on-Ribble, Ribbleton, Longton
+- **Lancaster (LA1–LA2):** Bowerham, Scotforth, Galgate, Halton, Caton
+- **Chorley (PR6–PR7):** Chorley, Euxton, Buckshaw Village, Eccleston, Clayton-le-Woods
+- **Blackpool (FY1–FY5):** Bispham, South Shore, Layton, Marton, Thornton-Cleveleys
+- **Morecambe (LA3–LA4):** Heysham, Bare, Torrisholme, Bolton-le-Sands, Carnforth
+- **Kendal (LA8–LA9):** Oxenholme, Burneside, Staveley, Natland, Milnthorpe
+- **Kirkham (PR4):** Wesham, Freckleton, Warton, Wrea Green, Elswick
 
 ## Direct Contact & Key Pages
-- **Website:** https://homespinephysio.com/
-- **Contact & Booking Enquiries:** https://homespinephysio.com/contact.html
-- **Local Area Pages:** https://homespinephysio.com/preston.html · https://homespinephysio.com/lancaster.html · https://homespinephysio.com/chorley.html · https://homespinephysio.com/blackpool.html
-- **Privacy & Clinical Governance (UK GDPR):** https://homespinephysio.com/privacy.html
-- **Telephone:** +44 7846 232699 (07846 232699)
-- **Email:** hello@homespinephysio.com
-- **WhatsApp:** https://wa.me/447846232699
+- **Website:** https://www.spinephysioathome.co.uk/
+- **Contact Page:** https://www.spinephysioathome.co.uk/contact.html
+- **Local Pages:** https://www.spinephysioathome.co.uk/preston.html · https://www.spinephysioathome.co.uk/lancaster.html · https://www.spinephysioathome.co.uk/chorley.html · https://www.spinephysioathome.co.uk/blackpool.html
+- **Privacy & Governance:** https://www.spinephysioathome.co.uk/privacy.html
+- **Telephone:** 07846 232699 (+44 7846 232699) · **Email:** hello@homespinephysio.com

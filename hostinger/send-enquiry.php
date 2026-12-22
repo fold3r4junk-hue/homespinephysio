@@ -81,10 +81,11 @@ $allowedTowns = [
 $allowedServices = [
     'Initial Home Assessment (£125 · 60 min)',
     'Follow-Up Home Treatment (£110 · 30 min)',
-    'Scan Referral / Radiology Review',
-    'Medico-Legal Report',
+    'Spinal Pain from Repetitive Strain (Workplace / Sports)',
+    'MRI Scan Review / Clinical Opinion',
+    'Medico-Legal Spinal Report',
+    'National Home Review (Complex Physio-Legal)',
     'Case Conference',
-    'Spinal Occupational Health Assessment',
 ];
 
 $name     = clean_line((string) ($_POST['name'] ?? ''), 120);
@@ -110,7 +111,7 @@ $safeEmail = preg_replace('/[\x00-\x1F\x7F<>",;:\\\\]/', '', $email);
 
 $to      = 'hello@homespinephysio.com';
 $subject = "HomeSpinePhysio Enquiry - {$service} ({$town})";
-$body    = "New administrative enquiry received via homespinephysio.com\n"
+$body    = "New administrative enquiry received via www.spinephysioathome.co.uk\n"
          . "--------------------------------------------------\n"
          . "Name:      {$name}\n"
          . "Telephone: {$phone}\n"

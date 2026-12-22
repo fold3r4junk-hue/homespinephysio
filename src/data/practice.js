@@ -4,12 +4,15 @@
  */
 export const PRACTICE = {
   brandName: 'HomeSpinePhysio',
+  legalEntity: 'Lancashire MSK & Spine Solutions Limited',
+  companyNumber: '15696991',
+  registeredAddress: '20 Mannin Way, Lancaster Business Park, Caton Road, Lancaster, United Kingdom, LA1 3SW',
   tagline: 'Specialist spinal physiotherapy at home · Lancashire & South Cumbria',
   consultantName: 'Mr Poorna P Veerappa, MSc, BSc, MCSP',
   consultantShortName: 'Mr Poorna P Veerappa',
   consultantTitle: 'Consultant Physiotherapist in Spinal Orthopaedics',
   qualifications:
-    'BSc Physiotherapy (1997) · MSc Neuroscience (2002) · Trained in Spinal Radiology · Non-Surgical Spinal Lead (NHS Teaching Hospital & Trauma Centre)',
+    'BSc Physiotherapy (1997) · MPT (MSc Physiotherapy in Neurosciences, 2002) · Trained in Spinal Radiology · Non-Surgical Spinal Lead (Large Teaching Hospital & Major Trauma Centre)',
   personalQuote:
     '“I feel I have now acquired the skills and expertise to understand low back pain, and that I can genuinely do good for my patients and my local community by raising the profile of spinal health.”',
 
@@ -18,6 +21,7 @@ export const PRACTICE = {
   hcpcVerifyUrl: 'https://www.hcpc-uk.org/check-the-register/',
   cspNumber: '073151',
   cspUrl: 'https://www.csp.org.uk/',
+  icoNumber: 'ZB579500',
   insuranceSummary: '£7.5m Medical Professional Liability (£10m aggregate) · £10m Public Liability (CSP / James Hallam, 1 Jul 2026 – 30 Jun 2027)',
   sbprUrl: 'https://www.sbpr.info/',
 
