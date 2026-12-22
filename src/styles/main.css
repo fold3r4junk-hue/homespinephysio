@@ -718,19 +718,140 @@ html.is-night .pill--dark:hover {
   display: block;
 }
 
-/* Subtle warm vignette so typography always has razor-sharp contrast */
+/* Subtle warm vignette: crisp contrast on left for typography, clear window on right for 3D spine */
 .hero__vignette {
   position: absolute;
   inset: 0;
   z-index: 1;
   pointer-events: none;
-  background: radial-gradient(circle at 72% 48%, rgba(244, 239, 230, 0.08) 0%, rgba(244, 239, 230, 0.88) 62%, rgba(244, 239, 230, 0.96) 100%);
+  background: radial-gradient(circle at 74% 44%, rgba(244, 239, 230, 0.06) 0%, rgba(244, 239, 230, 0.84) 56%, rgba(244, 239, 230, 0.96) 100%);
 }
 
 .hero__content {
   position: relative;
   z-index: 2;
+  width: 100%;
   max-width: 740px;
+}
+
+.hero__eyebrow-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 18px;
+  margin-bottom: clamp(16px, 2vw, 24px);
+}
+
+.hero__dynamic-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--hairline);
+  background: rgba(255, 253, 248, 0.78);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--testo);
+}
+
+#hero-focus-text {
+  display: inline-block;
+  transition: opacity 0.35s var(--ease-out), transform 0.35s var(--ease-out);
+}
+
+#hero-focus-text.is-switching {
+  opacity: 0;
+  transform: translateY(-6px);
+}
+
+/* Dynamic Masked Editorial Headline Reveal */
+.hero__headline {
+  display: flex;
+  flex-direction: column;
+}
+
+.hero-line {
+  display: block;
+  overflow: hidden;
+  padding-bottom: 0.06em;
+  margin-bottom: -0.04em;
+}
+
+.hero-line__inner {
+  display: inline-block;
+}
+
+.hero__accent-underline {
+  position: relative;
+  display: inline-block;
+  color: var(--rosso);
+  background-image:
+    linear-gradient(90deg, #c8102e 0%, #d43822 55%, #e66a22 100%),
+    linear-gradient(90deg, rgba(200, 16, 46, 0.18), rgba(200, 16, 46, 0.18));
+  background-repeat: no-repeat;
+  background-position: left center, left center;
+  background-size: 0% 100%, 100% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  transition: background-size 1.9s cubic-bezier(0.22, 1, 0.36, 1) 0.55s;
+}
+
+html.hero-ready .hero__accent-underline,
+html.reduced-motion .hero__accent-underline {
+  background-size: 100% 100%, 100% 100%;
+}
+
+html.js-anim:not(.reduced-motion) .hero-line__inner {
+  transform: translateY(108%);
+  opacity: 0;
+  transition: transform 0.8s var(--ease-out), opacity 0.6s ease;
+}
+
+html.js-anim.hero-ready .hero-line:nth-child(1) .hero-line__inner {
+  transform: translateY(0);
+  opacity: 1;
+  transition-delay: 0.06s;
+}
+
+html.js-anim.hero-ready .hero-line:nth-child(2) .hero-line__inner {
+  transform: translateY(0);
+  opacity: 1;
+  transition-delay: 0.18s;
+}
+
+html.js-anim.hero-ready .hero-line:nth-child(3) .hero-line__inner {
+  transform: translateY(0);
+  opacity: 1;
+  transition-delay: 0.3s;
+}
+
+html.js-anim:not(.reduced-motion) .hero__three-sentences,
+html.js-anim:not(.reduced-motion) .hero__ctas,
+html.js-anim:not(.reduced-motion) .hero__trust-strip {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.65s var(--ease-out), transform 0.65s var(--ease-out);
+}
+
+html.js-anim.hero-ready .hero__three-sentences {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 0.42s;
+}
+
+html.js-anim.hero-ready .hero__ctas {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 0.54s;
+}
+
+html.js-anim.hero-ready .hero__trust-strip {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 0.66s;
 }
 
 .hero__three-sentences {
@@ -2413,10 +2534,13 @@ html.reduced-motion .manifesto__fill {
   .hero__vignette {
     background: linear-gradient(
       90deg,
-      rgba(244, 239, 230, 0.94) 0%,
-      rgba(244, 239, 230, 0.82) 52%,
-      rgba(244, 239, 230, 0.16) 100%
+      rgba(244, 239, 230, 0.95) 0%,
+      rgba(244, 239, 230, 0.84) 54%,
+      rgba(244, 239, 230, 0.14) 100%
     );
+  }
+  .hero__content {
+    max-width: 620px;
   }
 }
 
@@ -2478,6 +2602,11 @@ html.reduced-motion .manifesto__fill {
       rgba(244, 239, 230, 0.78) 38%,
       rgba(244, 239, 230, 0.94) 76%
     );
+  }
+
+  .hero__content {
+    margin-left: 0;
+    max-width: 100%;
   }
 
   #spine-canvas {

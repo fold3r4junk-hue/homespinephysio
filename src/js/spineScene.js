@@ -261,17 +261,17 @@ export function initSpineScene(canvas) {
     camera.updateProjectionMatrix();
 
     if (width >= 1080) {
-      basePosY = 0.02;
-      spineGroup.position.set(2.55, basePosY, 0);
-      spineGroup.scale.setScalar(0.84);
+      basePosY = 0.24;
+      spineGroup.position.set(2.85, basePosY, 0);
+      spineGroup.scale.setScalar(0.62);
     } else if (width >= 681) {
-      basePosY = 0.04;
-      spineGroup.position.set(1.85, basePosY, -0.5);
-      spineGroup.scale.setScalar(0.76);
+      basePosY = 0.22;
+      spineGroup.position.set(2.05, basePosY, -0.45);
+      spineGroup.scale.setScalar(0.56);
     } else {
-      basePosY = 0.95;
-      spineGroup.position.set(0.88, basePosY, -1.2);
-      spineGroup.scale.setScalar(0.6);
+      basePosY = 1.05;
+      spineGroup.position.set(0.75, basePosY, -1.2);
+      spineGroup.scale.setScalar(0.5);
     }
   }
 

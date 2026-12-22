@@ -112,6 +112,7 @@ export function initApp() {
   if (preloader) {
     if (reducedMotion) {
       preloader.classList.add('is-done');
+      html.classList.add('hero-ready');
       preloaderFinished = true;
     } else {
       const numEl = preloader.querySelector('.preloader__num');
@@ -127,6 +128,7 @@ export function initApp() {
         } else {
           setTimeout(() => {
             preloader.classList.add('is-done');
+            html.classList.add('hero-ready');
             preloaderFinished = true;
             spineCtrl.playDecompression();
           }, 420);
@@ -134,6 +136,29 @@ export function initApp() {
       }
       requestAnimationFrame(stepPreloader);
     }
+  } else {
+    html.classList.add('hero-ready');
+  }
+
+  // Dynamic rotating clinical focus pill in Hero eyebrow
+  const heroFocusEl = document.getElementById('hero-focus-text');
+  if (heroFocusEl) {
+    const focusPhrases = [
+      'Sciatica & Lumbar Disc Care',
+      'Post-Surgical Spine Rehab',
+      'MRI Guidance & Interpretation',
+      'Lancashire & South Cumbria',
+    ];
+    let focusIdx = 0;
+    setInterval(() => {
+      if (reducedMotion || document.hidden) return;
+      heroFocusEl.classList.add('is-switching');
+      setTimeout(() => {
+        focusIdx = (focusIdx + 1) % focusPhrases.length;
+        heroFocusEl.textContent = focusPhrases[focusIdx];
+        heroFocusEl.classList.remove('is-switching');
+      }, 340);
+    }, 3400);
   }
 
   // 3. Lenis Smooth Scroll (snappy, synchronous feel)
